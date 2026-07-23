@@ -1,4 +1,4 @@
-# Centralized TGW and Network Firewall Transit Lab
+# "Transitive" Transit Gateway Peerings via Centralized Network Firewall Lab
 
 **I have a blog post explaining this repo in detail, click [here](https://builder.aws.com/content/3GqcRW0hnSkvaR9uEQjkCrTUMR2/crossing-two-non-transitive-aws-transit-gateway-peerings-with-an-inspection-vpc) to read it.**
 
